@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-30T05:52:44.162126+00:00",
-  "total_sources": 1073,
+  "updated_at": "2026-11-30T18:10:44.810360+00:00",
+  "total_sources": 1082,
   "events": [
     {
       "id": "9ef3c839c0a5b948",
@@ -28517,7 +28517,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-11-26T16:15:54.254297+00:00",
-      "last_seen": "2026-11-30T05:52:43.967042+00:00",
+      "last_seen": "2026-11-30T18:10:44.691990+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -28544,7 +28544,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-11-26T16:15:54.254970+00:00",
-      "last_seen": "2026-11-30T05:52:43.967261+00:00",
+      "last_seen": "2026-11-30T18:10:44.692130+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -28625,7 +28625,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-11-26T16:15:54.255251+00:00",
-      "last_seen": "2026-11-30T05:52:43.967649+00:00",
+      "last_seen": "2026-11-30T18:10:44.692271+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -28760,7 +28760,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-11-27T01:26:20.346001+00:00",
-      "last_seen": "2026-11-30T05:52:43.966922+00:00",
+      "last_seen": "2026-11-30T18:10:44.691923+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -28787,7 +28787,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-11-27T16:00:48.456682+00:00",
-      "last_seen": "2026-11-30T05:52:43.966565+00:00",
+      "last_seen": "2026-11-30T18:10:44.691752+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -28814,7 +28814,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-11-27T16:00:48.457218+00:00",
-      "last_seen": "2026-11-30T05:52:43.966709+00:00",
+      "last_seen": "2026-11-30T18:10:44.691830+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -28841,7 +28841,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-11-28T00:59:16.358128+00:00",
-      "last_seen": "2026-11-30T05:52:43.966387+00:00",
+      "last_seen": "2026-11-30T18:10:44.691662+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -28868,7 +28868,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-11-28T14:57:17.595416+00:00",
-      "last_seen": "2026-11-30T05:52:43.966255+00:00",
+      "last_seen": "2026-11-30T18:10:44.691587+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -28895,7 +28895,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-11-29T14:56:44.767437+00:00",
-      "last_seen": "2026-11-30T05:52:43.965988+00:00",
+      "last_seen": "2026-11-30T18:10:44.691409+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -28949,7 +28949,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-11-30T05:52:43.965603+00:00",
-      "last_seen": "2026-11-30T05:52:43.965603+00:00",
+      "last_seen": "2026-11-30T18:10:44.691283+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -28976,7 +28976,250 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-11-30T05:52:43.965836+00:00",
-      "last_seen": "2026-11-30T05:52:43.965836+00:00",
+      "last_seen": "2026-11-30T18:10:44.691192+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "9d0f68b599229b9f",
+      "title": "Education Secretary sets out plans to give new life and prominence to creative, vocational and technical subjects as part of tomorrow\u2019s curriculum overhaul",
+      "url": "https://www.gov.uk/government/news/education-secretary-sets-out-plans-to-give-new-life-and-prominence-to-creative-vocational-and-technical-subjects-as-part-of-tomorrows-curriculum-overh",
+      "start_date": "2026-11-30T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "Major reform to \u201cProgress 8\u201d measure on which schools are judged to give equal status to high-quality creative, technical and vocational subjects.",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-11-30T18:10:44.690184+00:00",
+      "last_seen": "2026-11-30T18:10:44.690184+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "60cb9cfd14a589ad",
+      "title": "Certification Officer: Announcements",
+      "url": "https://www.gov.uk/government/news/certification-officer-announcements--2",
+      "start_date": "2026-11-30T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "General announcements and latest decisions of the Certification Officer.",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-11-30T18:10:44.690729+00:00",
+      "last_seen": "2026-11-30T18:10:44.690729+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "7cec9d566eea53ae",
+      "title": "The AAIB has deployed a team to Edinburgh Airport",
+      "url": "https://www.gov.uk/government/news/the-aaib-has-deployed-a-team-to-edinburgh-airport",
+      "start_date": "2026-11-30T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "An investigation into aneventat Edinburgh Airport has begun",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-11-30T18:10:44.690797+00:00",
+      "last_seen": "2026-11-30T18:10:44.690797+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "9b68790edf8e8311",
+      "title": "NDA Supply Chain Awards 2027 now open for entry",
+      "url": "https://www.gov.uk/government/news/nda-supply-chain-awards-2027-now-open-for-entry",
+      "start_date": "2026-11-30T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "Nominations now being accepted for the NDA 2027 Supply Chain awards",
+      "organiser": null,
+      "tags": [
+        "awards"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-11-30T18:10:44.690857+00:00",
+      "last_seen": "2026-11-30T18:10:44.690857+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "4f2ba26a899a1b04",
+      "title": "How we protected the UK and space in October 2026",
+      "url": "https://www.gov.uk/government/news/how-we-protected-the-uk-and-space-in-october-2026",
+      "start_date": "2026-11-30T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "This report was issued in November 2026 and covers the time period 1 October 2026 to 31 October 2026 inclusive.",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-11-30T18:10:44.690916+00:00",
+      "last_seen": "2026-11-30T18:10:44.690916+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "0d56e4a9d0fc1413",
+      "title": "Anglian Water fined \u00a3600,000 for Norfolk pollution",
+      "url": "https://www.gov.uk/government/news/anglian-water-fined-600000-for-norfolk-pollution",
+      "start_date": "2026-11-30T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "Sewage overwhelmed river - 4,000 fish died",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-11-30T18:10:44.690986+00:00",
+      "last_seen": "2026-11-30T18:10:44.690986+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "1daf7a35f0181dc4",
+      "title": "New \u00a3500 million investment partnership to scale British defence innovators and back around 5,000 jobs",
+      "url": "https://www.gov.uk/government/news/new-500-million-investment-partnership-to-scale-british-defence-innovators-and-back-around-5000-jobs",
+      "start_date": "2026-11-30T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "Partnership between MOD and Bridgepoint Group to help scale innovative British companies and drive growth.",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-11-30T18:10:44.691041+00:00",
+      "last_seen": "2026-11-30T18:10:44.691041+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "0642c28e50271d5c",
+      "title": "New curriculum will make school unmissable",
+      "url": "https://www.gov.uk/government/news/new-curriculum-will-make-school-unmissable",
+      "start_date": "2026-11-30T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "Expert-led reforms will raise standards and stretch every child, applying the science of learning across subjects to inspire a love of learning.",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-11-30T18:10:44.691120+00:00",
+      "last_seen": "2026-11-30T18:10:44.691120+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "5288aabca6e2b846",
+      "title": "Improving accountability in NHS to win public trust",
+      "url": "https://www.gov.uk/government/speeches/improving-accountability-in-nhs-to-win-public-trust",
+      "start_date": "2026-11-26T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "The Minister of State for Health spoke about turning ambition into action at the NHS Alliance autumn conference.",
+      "organiser": null,
+      "tags": [
+        "conference"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-11-30T18:10:44.692209+00:00",
+      "last_seen": "2026-11-30T18:10:44.692209+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
