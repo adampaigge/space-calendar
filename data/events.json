@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-02T14:49:28.833463+00:00",
-  "total_sources": 1092,
+  "updated_at": "2026-12-03T19:15:35.043757+00:00",
+  "total_sources": 1103,
   "events": [
     {
       "id": "9ef3c839c0a5b948",
@@ -29246,7 +29246,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-01T13:57:21.280256+00:00",
-      "last_seen": "2026-12-02T14:49:28.690201+00:00",
+      "last_seen": "2026-12-03T19:15:34.902835+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -29273,7 +29273,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-01T13:57:21.281234+00:00",
-      "last_seen": "2026-12-02T14:49:28.690294+00:00",
+      "last_seen": "2026-12-03T19:15:34.902927+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -29300,7 +29300,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-01T13:57:21.281469+00:00",
-      "last_seen": "2026-12-02T14:49:28.690374+00:00",
+      "last_seen": "2026-12-03T19:15:34.903003+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -29354,7 +29354,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-02T14:49:28.689176+00:00",
-      "last_seen": "2026-12-02T14:49:28.689176+00:00",
+      "last_seen": "2026-12-03T19:15:34.902334+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -29381,7 +29381,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-02T14:49:28.689721+00:00",
-      "last_seen": "2026-12-02T14:49:28.689721+00:00",
+      "last_seen": "2026-12-03T19:15:34.902411+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -29408,7 +29408,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-02T14:49:28.689819+00:00",
-      "last_seen": "2026-12-02T14:49:28.689819+00:00",
+      "last_seen": "2026-12-03T19:15:34.902490+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -29435,7 +29435,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-02T14:49:28.689929+00:00",
-      "last_seen": "2026-12-02T14:49:28.689929+00:00",
+      "last_seen": "2026-12-03T19:15:34.902591+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -29462,7 +29462,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-02T14:49:28.690041+00:00",
-      "last_seen": "2026-12-02T14:49:28.690041+00:00",
+      "last_seen": "2026-12-03T19:15:34.902688+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -29489,7 +29489,304 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-02T14:49:28.690137+00:00",
-      "last_seen": "2026-12-02T14:49:28.690137+00:00",
+      "last_seen": "2026-12-03T19:15:34.902777+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "2cb3f6e601ac65b7",
+      "title": "Economic Crime Plan launched",
+      "url": "https://www.gov.uk/government/speeches/economic-crime-plan-launched",
+      "start_date": "2026-12-03T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "Lord Hanson delivered a keynote speech at the Economic Crime Congress, launching the plan which sets out the UK's response to wider economic crime.",
+      "organiser": null,
+      "tags": [
+        "conference"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-03T19:15:34.900965+00:00",
+      "last_seen": "2026-12-03T19:15:34.900965+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "0ae3e3f7c3fe3508",
+      "title": "UK jobs and security boost as Norway chooses British helicopters to hunt Russian submarines",
+      "url": "https://www.gov.uk/government/news/uk-jobs-and-security-boost-as-norway-chooses-british-helicopters-to-hunt-russian-submarines",
+      "start_date": "2026-12-03T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "2,000 British jobs will be supported as Norway chooses UK-built helicopters to operate alongside its British-made Type 26 frigates, strengthening the two countries\u2019 ability to hunt Russian submarines and protect the North At\u2026",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-03T19:15:34.901456+00:00",
+      "last_seen": "2026-12-03T19:15:34.901456+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "345031694cf1bd54",
+      "title": "Latest weekly winter virus surveillance data",
+      "url": "https://www.gov.uk/government/news/latest-ukhsa-weekly-winter-virus-surveillance-data",
+      "start_date": "2026-12-03T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "Report monitoring respiratory viruses for the 2026/27 season.",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-03T19:15:34.901629+00:00",
+      "last_seen": "2026-12-03T19:15:34.901629+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "caa05f88ba386641",
+      "title": "Stay Coast Clever this Christmas: call 999 and ask for the Coastguard",
+      "url": "https://www.gov.uk/government/news/stay-coast-clever-this-christmas-call-999-and-ask-for-the-coastguard",
+      "start_date": "2026-12-03T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "HM Coastguard is urging people to stay Coast Clever this winter by remembering one simple message: in an emergency at the coast, call 999 and ask for the Coastguard.",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-03T19:15:34.901691+00:00",
+      "last_seen": "2026-12-03T19:15:34.901691+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "b667f583dd4db77c",
+      "title": "Essential flood defence works in Cockermouth to be carried out",
+      "url": "https://www.gov.uk/government/news/essential-flood-defence-works-in-cockermouth-to-be-carried-out",
+      "start_date": "2026-12-03T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "The Environment Agency is to carry out essential work at the Old Courthouse in Cockermouth to reduce the risk of flooding to communities and businesses.",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-03T19:15:34.901786+00:00",
+      "last_seen": "2026-12-03T19:15:34.901786+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "5d5bdff6e2d5c97e",
+      "title": "More help for people sleeping rough",
+      "url": "https://www.gov.uk/government/news/more-help-for-people-sleeping-rough",
+      "start_date": "2026-12-03T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "Drug and alcohol treatment alongside housing support as part of Prime Minister pledge",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-03T19:15:34.901870+00:00",
+      "last_seen": "2026-12-03T19:15:34.901870+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "3385c3b62a282a95",
+      "title": "Minister for International Development and Africa speech at Future Advocacy's 10th Anniversary Reception",
+      "url": "https://www.gov.uk/government/speeches/minister-for-international-development-and-africa-speech-at-future-advocacys-10th-anniversary-reception",
+      "start_date": "2026-12-03T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "Kirsty McNeill, Minister of State for International Development and Africa speech at Future Advocacy's 10th Anniversary Reception",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-03T19:15:34.901939+00:00",
+      "last_seen": "2026-12-03T19:15:34.901939+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "287f6e80f20c7044",
+      "title": "Thousands to benefit from extra support through HMRC funding for voluntary and community organisations",
+      "url": "https://www.gov.uk/government/news/thousands-to-benefit-from-extra-support-through-hmrc-funding-for-voluntary-and-community-organisations",
+      "start_date": "2026-12-03T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "HMRC-funded organisations supporting customers who need extra help announced.",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-03T19:15:34.902023+00:00",
+      "last_seen": "2026-12-03T19:15:34.902023+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "ed0c93a24bfb33ef",
+      "title": "Energy Secretary to protect Britain from \u201cbroken\u201d energy system",
+      "url": "https://www.gov.uk/government/news/energy-secretary-to-protect-britain-from-broken-energy-system",
+      "start_date": "2026-12-02T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "Energy Secretary opens the Second Reading of the Energy Independence Bill.",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-03T19:15:34.902095+00:00",
+      "last_seen": "2026-12-03T19:15:34.902095+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "14206cf93477a22b",
+      "title": "Biggest ever order of new Great British Railways trains for better journeys on country's busiest commuter lines",
+      "url": "https://www.gov.uk/government/news/biggest-ever-order-of-new-great-british-railways-trains-for-better-journeys-on-countrys-busiest-commuter-lines",
+      "start_date": "2026-12-02T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "A historic investment in British-built trains will provide passengers with newer, more reliable services and create skilled manufacturing jobs here in Britain.",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-03T19:15:34.902171+00:00",
+      "last_seen": "2026-12-03T19:15:34.902171+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "98f76a37d9bf4da3",
+      "title": "2026 Indo-Pacific Conference: Minister Winterton keynote speech",
+      "url": "https://www.gov.uk/government/speeches/2026-indo-pacific-conference-minister-winterton-keynote-speech",
+      "start_date": "2026-12-02T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "UK Minister for the Indo-Pacific Rosie Winterton delivered a keynote speech at the 2026 Indo-Pacific Conference.",
+      "organiser": null,
+      "tags": [
+        "conference"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-03T19:15:34.902268+00:00",
+      "last_seen": "2026-12-03T19:15:34.902268+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
