@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-03T19:15:35.043757+00:00",
-  "total_sources": 1103,
+  "updated_at": "2026-12-04T12:41:30.773313+00:00",
+  "total_sources": 1109,
   "events": [
     {
       "id": "9ef3c839c0a5b948",
@@ -29354,7 +29354,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-02T14:49:28.689176+00:00",
-      "last_seen": "2026-12-03T19:15:34.902334+00:00",
+      "last_seen": "2026-12-04T12:41:30.539090+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -29381,7 +29381,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-02T14:49:28.689721+00:00",
-      "last_seen": "2026-12-03T19:15:34.902411+00:00",
+      "last_seen": "2026-12-04T12:41:30.539197+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -29408,7 +29408,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-02T14:49:28.689819+00:00",
-      "last_seen": "2026-12-03T19:15:34.902490+00:00",
+      "last_seen": "2026-12-04T12:41:30.539304+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -29516,7 +29516,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-03T19:15:34.900965+00:00",
-      "last_seen": "2026-12-03T19:15:34.900965+00:00",
+      "last_seen": "2026-12-04T12:41:30.537894+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -29543,7 +29543,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-03T19:15:34.901456+00:00",
-      "last_seen": "2026-12-03T19:15:34.901456+00:00",
+      "last_seen": "2026-12-04T12:41:30.537991+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -29570,7 +29570,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-03T19:15:34.901629+00:00",
-      "last_seen": "2026-12-03T19:15:34.901629+00:00",
+      "last_seen": "2026-12-04T12:41:30.538152+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -29597,7 +29597,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-03T19:15:34.901691+00:00",
-      "last_seen": "2026-12-03T19:15:34.901691+00:00",
+      "last_seen": "2026-12-04T12:41:30.538228+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -29624,7 +29624,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-03T19:15:34.901786+00:00",
-      "last_seen": "2026-12-03T19:15:34.901786+00:00",
+      "last_seen": "2026-12-04T12:41:30.538349+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -29651,7 +29651,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-03T19:15:34.901870+00:00",
-      "last_seen": "2026-12-03T19:15:34.901870+00:00",
+      "last_seen": "2026-12-04T12:41:30.538460+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -29678,7 +29678,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-03T19:15:34.901939+00:00",
-      "last_seen": "2026-12-03T19:15:34.901939+00:00",
+      "last_seen": "2026-12-04T12:41:30.538552+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -29705,7 +29705,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-03T19:15:34.902023+00:00",
-      "last_seen": "2026-12-03T19:15:34.902023+00:00",
+      "last_seen": "2026-12-04T12:41:30.538670+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -29732,7 +29732,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-03T19:15:34.902095+00:00",
-      "last_seen": "2026-12-03T19:15:34.902095+00:00",
+      "last_seen": "2026-12-04T12:41:30.538770+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -29759,7 +29759,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-03T19:15:34.902171+00:00",
-      "last_seen": "2026-12-03T19:15:34.902171+00:00",
+      "last_seen": "2026-12-04T12:41:30.538870+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -29786,7 +29786,169 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-03T19:15:34.902268+00:00",
-      "last_seen": "2026-12-03T19:15:34.902268+00:00",
+      "last_seen": "2026-12-04T12:41:30.538998+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "5400e3ceb97985d5",
+      "title": "Joint statement: UK and South Africa agree ambitious new programme of cooperation at the 14th Session of the UK-SA Bilateral Forum - 26 November 2026",
+      "url": "https://www.gov.uk/government/news/joint-statement-uk-and-south-africa-agree-ambitious-new-programme-of-cooperation-at-the-14th-session-of-the-uk-sa-bilateral-forum-26-november-2026",
+      "start_date": "2026-12-04T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "New agreements and partnerships to deepen trade and investment, advance health, science and gender equality, support infrastructure and the just energy transition, and strengthen security cooperation.",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-04T12:41:30.536540+00:00",
+      "last_seen": "2026-12-04T12:41:30.536540+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "8d90e35da40cbd4f",
+      "title": "Women, Peace and Security: joint statement to the OSCE Ministerial Council 2026",
+      "url": "https://www.gov.uk/government/speeches/women-peace-and-security-joint-statement-to-the-osce-ministerial-council-2026",
+      "start_date": "2026-12-04T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "The UK and partners call for action on Women, Peace and Security commitments and for women\u2019s full, equal and meaningful participation in peace and security.",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-04T12:41:30.537259+00:00",
+      "last_seen": "2026-12-04T12:41:30.537259+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "f4cc2ea7c8e321fa",
+      "title": "Human rights and fundamental freedoms: joint statement to the OSCE Ministerial Council 2026",
+      "url": "https://www.gov.uk/government/speeches/human-rights-and-fundamental-freedoms-joint-statement-to-the-osce-ministerial-council-2026",
+      "start_date": "2026-12-04T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "UK and others recall that ensuring respect for human rights and fundamental freedoms is a prerequisite for lasting security and peace among and within States.",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-04T12:41:30.537412+00:00",
+      "last_seen": "2026-12-04T12:41:30.537412+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "fd8556320c0079bf",
+      "title": "High-level summary of the Arrangement between New Zealand and the United Kingdom to enable in-orbit servicing and active debris removal operations",
+      "url": "https://www.gov.uk/government/news/high-level-summary-of-the-arrangement-between-new-zealand-and-the-united-kingdom-to-enable-in-orbit-servicing-and-active-debris-removal-operations",
+      "start_date": "2026-12-04T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "\u2026It is designed to complement international law, and does not set out provisions which are contrary to the UNspacetreaties.\u2026",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-04T12:41:30.537557+00:00",
+      "last_seen": "2026-12-04T12:41:30.537557+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "bfb336d217b1637c",
+      "title": "Back of the net: Government teams up with football stadiums and music festivals to end throwaway packaging in war on waste",
+      "url": "https://www.gov.uk/government/news/back-of-the-net-government-teams-up-with-football-stadiums-and-music-festivals-to-end-throwaway-packaging-in-war-on-waste",
+      "start_date": "2026-12-04T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "Venues urged to share ways to help punters cut waste and packaging tax fees",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-04T12:41:30.537706+00:00",
+      "last_seen": "2026-12-04T12:41:30.537706+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "15302cccdd73950e",
+      "title": "Certification Officer: Announcements",
+      "url": "https://www.gov.uk/government/news/certification-officer-announcements--2",
+      "start_date": "2026-12-04T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "General announcements and latest decisions of the Certification Officer.",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-04T12:41:30.537819+00:00",
+      "last_seen": "2026-12-04T12:41:30.537819+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
