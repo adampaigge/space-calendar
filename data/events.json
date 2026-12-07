@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07T05:54:27.561442+00:00",
-  "total_sources": 1113,
+  "updated_at": "2026-12-07T18:17:17.600614+00:00",
+  "total_sources": 1118,
   "events": [
     {
       "id": "9ef3c839c0a5b948",
@@ -29516,7 +29516,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-03T19:15:34.900965+00:00",
-      "last_seen": "2026-12-07T05:54:27.282130+00:00",
+      "last_seen": "2026-12-07T18:17:17.330252+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -29543,7 +29543,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-03T19:15:34.901456+00:00",
-      "last_seen": "2026-12-07T05:54:27.282244+00:00",
+      "last_seen": "2026-12-07T18:17:17.330398+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -29570,7 +29570,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-03T19:15:34.901629+00:00",
-      "last_seen": "2026-12-07T05:54:27.282443+00:00",
+      "last_seen": "2026-12-07T18:17:17.330623+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -29597,7 +29597,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-03T19:15:34.901691+00:00",
-      "last_seen": "2026-12-07T05:54:27.282528+00:00",
+      "last_seen": "2026-12-07T18:17:17.330728+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -29624,7 +29624,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-03T19:15:34.901786+00:00",
-      "last_seen": "2026-12-07T05:54:27.282691+00:00",
+      "last_seen": "2026-12-07T18:17:17.330889+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -29651,7 +29651,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-03T19:15:34.901870+00:00",
-      "last_seen": "2026-12-07T05:54:27.282830+00:00",
+      "last_seen": "2026-12-07T18:17:17.331044+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -29813,7 +29813,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-04T12:41:30.536540+00:00",
-      "last_seen": "2026-12-07T05:54:27.281196+00:00",
+      "last_seen": "2026-12-07T18:17:17.329152+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -29840,7 +29840,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-04T12:41:30.537259+00:00",
-      "last_seen": "2026-12-07T05:54:27.281401+00:00",
+      "last_seen": "2026-12-07T18:17:17.329415+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -29867,7 +29867,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-04T12:41:30.537412+00:00",
-      "last_seen": "2026-12-07T05:54:27.281564+00:00",
+      "last_seen": "2026-12-07T18:17:17.329607+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -29894,7 +29894,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-04T12:41:30.537557+00:00",
-      "last_seen": "2026-12-07T05:54:27.281733+00:00",
+      "last_seen": "2026-12-07T18:17:17.329776+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -29921,7 +29921,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-04T12:41:30.537706+00:00",
-      "last_seen": "2026-12-07T05:54:27.281913+00:00",
+      "last_seen": "2026-12-07T18:17:17.329974+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -29948,7 +29948,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-04T12:41:30.537819+00:00",
-      "last_seen": "2026-12-07T05:54:27.282045+00:00",
+      "last_seen": "2026-12-07T18:17:17.330121+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -29975,7 +29975,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-05T00:33:04.724340+00:00",
-      "last_seen": "2026-12-07T05:54:27.280868+00:00",
+      "last_seen": "2026-12-07T18:17:17.328808+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30002,7 +30002,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-05T00:33:04.725386+00:00",
-      "last_seen": "2026-12-07T05:54:27.281057+00:00",
+      "last_seen": "2026-12-07T18:17:17.329007+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30029,7 +30029,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-05T15:06:37.052695+00:00",
-      "last_seen": "2026-12-07T05:54:27.280726+00:00",
+      "last_seen": "2026-12-07T18:17:17.328673+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30057,6 +30057,141 @@
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-06T23:51:33.444558+00:00",
       "last_seen": "2026-12-07T05:54:27.279953+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "e6b26d06c498eb6a",
+      "title": "Economic Secretary to the Treasury speech at UK Policy Series: The Roadmap to Tokenised Markets",
+      "url": "https://www.gov.uk/government/speeches/economic-secretary-to-the-treasury-speech-at-uk-policy-series-the-roadmap-to-tokenised-markets",
+      "start_date": "2026-12-07T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "The Economic Secretary to the Treasury delivered her speech at UK Policy Series: The Roadmap to Tokenised Markets.",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-07T18:17:17.327066+00:00",
+      "last_seen": "2026-12-07T18:17:17.327066+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "168a164a7d4a9f0b",
+      "title": "UK signs best ever services trade deal with Switzerland",
+      "url": "https://www.gov.uk/government/news/uk-signs-best-ever-services-trade-deal-with-switzerland",
+      "start_date": "2026-12-07T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "Big boost for exports to Switzerland as UK signs its best ever services trade deal.",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-07T18:17:17.328070+00:00",
+      "last_seen": "2026-12-07T18:17:17.328070+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "619e4a7d7623c449",
+      "title": "Report 15/2026: Derailment of a passenger train at Shap",
+      "url": "https://www.gov.uk/government/news/report-152026-derailment-of-a-passenger-train-at-shap",
+      "start_date": "2026-12-07T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "RAIB has today released its report into the derailment of a passenger train at Shap, Cumbria, 3 November 2025.",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-07T18:17:17.328217+00:00",
+      "last_seen": "2026-12-07T18:17:17.328217+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "919702d58000e80c",
+      "title": "Homes England launches search for developer to regenerate landmark Moorfoot site in Sheffield",
+      "url": "https://www.gov.uk/government/news/homes-england-launches-search-for-developer-to-regenerate-landmark-moorfoot-site-in-sheffield",
+      "start_date": "2026-12-07T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "Developer search marks the next step towards transforming the Moorfoot site into a thriving new neighbourhood",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-07T18:17:17.328376+00:00",
+      "last_seen": "2026-12-07T18:17:17.328376+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "24ff7f45b7adb76e",
+      "title": "Health Secretary sets out plan for NHS to eradicate corridor care",
+      "url": "https://www.gov.uk/government/news/health-secretary-sets-plan-for-nhs-to-eradicate-corridor-care",
+      "start_date": "2026-12-06T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "Government launches ambitious new plan to bring forward the existing aim to end 'unacceptable and degrading' corridor care.",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-07T18:17:17.328527+00:00",
+      "last_seen": "2026-12-07T18:17:17.328527+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
