@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08T09:35:45.777426+00:00",
-  "total_sources": 1122,
+  "updated_at": "2026-12-08T22:59:11.998006+00:00",
+  "total_sources": 1129,
   "events": [
     {
       "id": "9ef3c839c0a5b948",
@@ -29813,7 +29813,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-04T12:41:30.536540+00:00",
-      "last_seen": "2026-12-08T09:35:45.494268+00:00",
+      "last_seen": "2026-12-08T22:59:11.775484+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -29975,7 +29975,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-05T00:33:04.724340+00:00",
-      "last_seen": "2026-12-08T09:35:45.493929+00:00",
+      "last_seen": "2026-12-08T22:59:11.775231+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30002,7 +30002,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-05T00:33:04.725386+00:00",
-      "last_seen": "2026-12-08T09:35:45.494131+00:00",
+      "last_seen": "2026-12-08T22:59:11.775377+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30029,7 +30029,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-05T15:06:37.052695+00:00",
-      "last_seen": "2026-12-08T09:35:45.493751+00:00",
+      "last_seen": "2026-12-08T22:59:11.775132+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30083,7 +30083,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-07T18:17:17.327066+00:00",
-      "last_seen": "2026-12-08T09:35:45.493088+00:00",
+      "last_seen": "2026-12-08T22:59:11.774604+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30110,7 +30110,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-07T18:17:17.328070+00:00",
-      "last_seen": "2026-12-08T09:35:45.493235+00:00",
+      "last_seen": "2026-12-08T22:59:11.774717+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30137,7 +30137,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-07T18:17:17.328217+00:00",
-      "last_seen": "2026-12-08T09:35:45.493351+00:00",
+      "last_seen": "2026-12-08T22:59:11.774819+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30164,7 +30164,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-07T18:17:17.328376+00:00",
-      "last_seen": "2026-12-08T09:35:45.493478+00:00",
+      "last_seen": "2026-12-08T22:59:11.774920+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30191,7 +30191,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-07T18:17:17.328527+00:00",
-      "last_seen": "2026-12-08T09:35:45.493616+00:00",
+      "last_seen": "2026-12-08T22:59:11.775028+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30218,7 +30218,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-08T09:35:45.491649+00:00",
-      "last_seen": "2026-12-08T09:35:45.491649+00:00",
+      "last_seen": "2026-12-08T22:59:11.774114+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30245,7 +30245,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-08T09:35:45.492568+00:00",
-      "last_seen": "2026-12-08T09:35:45.492568+00:00",
+      "last_seen": "2026-12-08T22:59:11.774249+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30272,7 +30272,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-08T09:35:45.492733+00:00",
-      "last_seen": "2026-12-08T09:35:45.492733+00:00",
+      "last_seen": "2026-12-08T22:59:11.774354+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30299,7 +30299,197 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-08T09:35:45.492943+00:00",
-      "last_seen": "2026-12-08T09:35:45.492943+00:00",
+      "last_seen": "2026-12-08T22:59:11.774495+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "48f3555612f7e22e",
+      "title": "\u201cGenerational moment\u201d as government acts on landmark antisemitism review",
+      "url": "https://www.gov.uk/government/news/generational-moment-as-government-acts-on-landmark-antisemitism-review",
+      "start_date": "2026-12-08T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "New training, guidance and practical resources will give teachers and leaders the confidence to identify, challenge and prevent antisemitism wherever it occurs.",
+      "organiser": null,
+      "tags": [
+        "workshop",
+        "hackathon"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-08T22:59:11.772594+00:00",
+      "last_seen": "2026-12-08T22:59:11.772594+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "7dd6f4facb8f9a22",
+      "title": "National Armaments publishes Early Market Engagement Playbook",
+      "url": "https://www.gov.uk/government/news/national-armaments-publishes-early-market-engagement-playbook",
+      "start_date": "2026-12-08T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "The Ministry of Defence (MOD) has published the guide to involve businesses earlier in defence planning.",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-08T22:59:11.773264+00:00",
+      "last_seen": "2026-12-08T22:59:11.773264+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "012171d27b27bdfe",
+      "title": "We remain committed to upholding UNCLOS, to supporting the implementation of the BBNJ Agreement and to working with partners to protect marine life and support sustainable fisheries: UK statement at the UN General Assembly",
+      "url": "https://www.gov.uk/government/speeches/we-remain-committed-to-upholding-unclos-to-supporting-the-implementation-of-the-bbnj-agreement-and-to-working-with-partners-to-protect-marine-life-and",
+      "start_date": "2026-12-08T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "Statement by The Rt Hon Baroness Winterton, Parliamentary Under-Secretary of State for Indo-Pacific and Small Island Developing States, at the UN General Assembly meeting on Oceans and the Law of the Sea.",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-08T22:59:11.773434+00:00",
+      "last_seen": "2026-12-08T22:59:11.773434+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "f31066ef887fa339",
+      "title": "Lisa Nandy's statement on social media regulations to raise the age of social media access to 16",
+      "url": "https://www.gov.uk/government/speeches/lisa-nandys-statement-on-social-media-regulations-to-raise-the-age-of-social-media-access-to-16",
+      "start_date": "2026-12-08T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "Secretary of State for Digital, Culture, Media and Sport Lisa Nandy's oral statement to the House of Commons on Tuesday 8th December.",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-08T22:59:11.773626+00:00",
+      "last_seen": "2026-12-08T22:59:11.773626+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "f742c99199d3c396",
+      "title": "\u00a35 million fund to accelerate regional fusion engineering",
+      "url": "https://www.gov.uk/government/news/5-million-fund-to-accelerate-regional-fusion-engineering",
+      "start_date": "2026-12-08T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "UKAEA announces more detail about how \u00a35m in funding from the South Yorkshire Mayoral Combined Authority will expand fusion research at UKAEA South Yorkshire.",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-08T22:59:11.773755+00:00",
+      "last_seen": "2026-12-08T22:59:11.773755+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "8f73fc83abf3a21b",
+      "title": "National Housing Bank provides \u00a342.4 million to accelerate infrastructure delivery at Manydown",
+      "url": "https://www.gov.uk/government/news/national-housing-bank-provides-424-million-to-accelerate-infrastructure-delivery-at-manydown",
+      "start_date": "2026-12-08T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "The loan will help bring forward roads, drainage and other infrastructure for a new community of up to 3,520 homes in Basingstoke.",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-08T22:59:11.773889+00:00",
+      "last_seen": "2026-12-08T22:59:11.773889+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "a825d8d487bded53",
+      "title": "APHA to host international wildlife disease modelling conference",
+      "url": "https://www.gov.uk/government/news/apha-to-host-international-wildlife-disease-modelling-conference",
+      "start_date": "2026-12-08T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "From 6 to 10 September 2027, researchers and practitioners will share how they use models to understand and manage diseases in wild animals.",
+      "organiser": null,
+      "tags": [
+        "conference"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-08T22:59:11.774011+00:00",
+      "last_seen": "2026-12-08T22:59:11.774011+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
