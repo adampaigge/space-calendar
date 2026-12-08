@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07T18:17:17.600614+00:00",
-  "total_sources": 1118,
+  "updated_at": "2026-12-08T09:35:45.777426+00:00",
+  "total_sources": 1122,
   "events": [
     {
       "id": "9ef3c839c0a5b948",
@@ -29516,7 +29516,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-03T19:15:34.900965+00:00",
-      "last_seen": "2026-12-07T18:17:17.330252+00:00",
+      "last_seen": "2026-12-08T09:35:45.495295+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -29543,7 +29543,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-03T19:15:34.901456+00:00",
-      "last_seen": "2026-12-07T18:17:17.330398+00:00",
+      "last_seen": "2026-12-08T09:35:45.495419+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -29813,7 +29813,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-04T12:41:30.536540+00:00",
-      "last_seen": "2026-12-07T18:17:17.329152+00:00",
+      "last_seen": "2026-12-08T09:35:45.494268+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -29840,7 +29840,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-04T12:41:30.537259+00:00",
-      "last_seen": "2026-12-07T18:17:17.329415+00:00",
+      "last_seen": "2026-12-08T09:35:45.494474+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -29867,7 +29867,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-04T12:41:30.537412+00:00",
-      "last_seen": "2026-12-07T18:17:17.329607+00:00",
+      "last_seen": "2026-12-08T09:35:45.494656+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -29894,7 +29894,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-04T12:41:30.537557+00:00",
-      "last_seen": "2026-12-07T18:17:17.329776+00:00",
+      "last_seen": "2026-12-08T09:35:45.494854+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -29921,7 +29921,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-04T12:41:30.537706+00:00",
-      "last_seen": "2026-12-07T18:17:17.329974+00:00",
+      "last_seen": "2026-12-08T09:35:45.495061+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -29948,7 +29948,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-04T12:41:30.537819+00:00",
-      "last_seen": "2026-12-07T18:17:17.330121+00:00",
+      "last_seen": "2026-12-08T09:35:45.495201+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -29975,7 +29975,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-05T00:33:04.724340+00:00",
-      "last_seen": "2026-12-07T18:17:17.328808+00:00",
+      "last_seen": "2026-12-08T09:35:45.493929+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30002,7 +30002,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-05T00:33:04.725386+00:00",
-      "last_seen": "2026-12-07T18:17:17.329007+00:00",
+      "last_seen": "2026-12-08T09:35:45.494131+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30029,7 +30029,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-05T15:06:37.052695+00:00",
-      "last_seen": "2026-12-07T18:17:17.328673+00:00",
+      "last_seen": "2026-12-08T09:35:45.493751+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30083,7 +30083,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-07T18:17:17.327066+00:00",
-      "last_seen": "2026-12-07T18:17:17.327066+00:00",
+      "last_seen": "2026-12-08T09:35:45.493088+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30110,7 +30110,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-07T18:17:17.328070+00:00",
-      "last_seen": "2026-12-07T18:17:17.328070+00:00",
+      "last_seen": "2026-12-08T09:35:45.493235+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30137,7 +30137,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-07T18:17:17.328217+00:00",
-      "last_seen": "2026-12-07T18:17:17.328217+00:00",
+      "last_seen": "2026-12-08T09:35:45.493351+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30164,7 +30164,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-07T18:17:17.328376+00:00",
-      "last_seen": "2026-12-07T18:17:17.328376+00:00",
+      "last_seen": "2026-12-08T09:35:45.493478+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30191,7 +30191,115 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-07T18:17:17.328527+00:00",
-      "last_seen": "2026-12-07T18:17:17.328527+00:00",
+      "last_seen": "2026-12-08T09:35:45.493616+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "da1dec0f9aa98ed8",
+      "title": "Government seeks views to help plug gaps in laws for AI chatbots and protect people from illegal content",
+      "url": "https://www.gov.uk/government/news/government-seeks-views-to-help-plug-gaps-in-laws-for-ai-chatbots-and-protect-people-from-illegal-content",
+      "start_date": "2026-12-08T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "Proposals to close the gap in online safety law so more AI chatbots must protect children and families from illegal content. Consultation open for seven weeks.",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-08T09:35:45.491649+00:00",
+      "last_seen": "2026-12-08T09:35:45.491649+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "6220a9c19a35ec81",
+      "title": "Civilian Gallantry List: December 2026",
+      "url": "https://www.gov.uk/government/news/civilian-gallantry-list-december-2026",
+      "start_date": "2026-12-08T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "This lists the names of people who have received a national gallantry award in recognition of their bravery during the attack in Southport on 29 July 2024.",
+      "organiser": null,
+      "tags": [
+        "awards"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-08T09:35:45.492568+00:00",
+      "last_seen": "2026-12-08T09:35:45.492568+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "d427f112e5b21124",
+      "title": "Children better protected under tough new sex offence laws to target vile predators",
+      "url": "https://www.gov.uk/government/news/children-better-protected-under-tough-new-sex-offence-laws-to-target-vile-predators",
+      "start_date": "2026-12-07T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "Children will be better protected from abuse under stronger laws that will mean adults who have sexual intercourse with someone under-16 face a life sentence, the government has announced today (8 December).",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-08T09:35:45.492733+00:00",
+      "last_seen": "2026-12-08T09:35:45.492733+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "b84f782188f9901c",
+      "title": "Childhood first: Government raises social media age to 16 from May 2027",
+      "url": "https://www.gov.uk/government/news/childhood-first-government-raises-social-media-age-to-16-from-may-2027",
+      "start_date": "2026-12-07T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "UK children will grow up in a safer online world as the age for social media accounts will rise to 16 years old",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-08T09:35:45.492943+00:00",
+      "last_seen": "2026-12-08T09:35:45.492943+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
