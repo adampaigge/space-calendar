@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08T22:59:11.998006+00:00",
-  "total_sources": 1129,
+  "updated_at": "2026-12-09T09:16:29.017994+00:00",
+  "total_sources": 1130,
   "events": [
     {
       "id": "9ef3c839c0a5b948",
@@ -29975,7 +29975,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-05T00:33:04.724340+00:00",
-      "last_seen": "2026-12-08T22:59:11.775231+00:00",
+      "last_seen": "2026-12-09T09:16:28.799037+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30002,7 +30002,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-05T00:33:04.725386+00:00",
-      "last_seen": "2026-12-08T22:59:11.775377+00:00",
+      "last_seen": "2026-12-09T09:16:28.799181+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30029,7 +30029,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-05T15:06:37.052695+00:00",
-      "last_seen": "2026-12-08T22:59:11.775132+00:00",
+      "last_seen": "2026-12-09T09:16:28.798935+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30083,7 +30083,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-07T18:17:17.327066+00:00",
-      "last_seen": "2026-12-08T22:59:11.774604+00:00",
+      "last_seen": "2026-12-09T09:16:28.798402+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30110,7 +30110,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-07T18:17:17.328070+00:00",
-      "last_seen": "2026-12-08T22:59:11.774717+00:00",
+      "last_seen": "2026-12-09T09:16:28.798511+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30137,7 +30137,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-07T18:17:17.328217+00:00",
-      "last_seen": "2026-12-08T22:59:11.774819+00:00",
+      "last_seen": "2026-12-09T09:16:28.798597+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30164,7 +30164,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-07T18:17:17.328376+00:00",
-      "last_seen": "2026-12-08T22:59:11.774920+00:00",
+      "last_seen": "2026-12-09T09:16:28.798693+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30191,7 +30191,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-07T18:17:17.328527+00:00",
-      "last_seen": "2026-12-08T22:59:11.775028+00:00",
+      "last_seen": "2026-12-09T09:16:28.798797+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30218,7 +30218,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-08T09:35:45.491649+00:00",
-      "last_seen": "2026-12-08T22:59:11.774114+00:00",
+      "last_seen": "2026-12-09T09:16:28.797928+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30245,7 +30245,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-08T09:35:45.492568+00:00",
-      "last_seen": "2026-12-08T22:59:11.774249+00:00",
+      "last_seen": "2026-12-09T09:16:28.798058+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30272,7 +30272,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-08T09:35:45.492733+00:00",
-      "last_seen": "2026-12-08T22:59:11.774354+00:00",
+      "last_seen": "2026-12-09T09:16:28.798158+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30299,7 +30299,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-08T09:35:45.492943+00:00",
-      "last_seen": "2026-12-08T22:59:11.774495+00:00",
+      "last_seen": "2026-12-09T09:16:28.798296+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30327,7 +30327,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-08T22:59:11.772594+00:00",
-      "last_seen": "2026-12-08T22:59:11.772594+00:00",
+      "last_seen": "2026-12-09T09:16:28.797003+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30354,7 +30354,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-08T22:59:11.773264+00:00",
-      "last_seen": "2026-12-08T22:59:11.773264+00:00",
+      "last_seen": "2026-12-09T09:16:28.797154+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30381,7 +30381,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-08T22:59:11.773434+00:00",
-      "last_seen": "2026-12-08T22:59:11.773434+00:00",
+      "last_seen": "2026-12-09T09:16:28.797258+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30408,7 +30408,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-08T22:59:11.773626+00:00",
-      "last_seen": "2026-12-08T22:59:11.773626+00:00",
+      "last_seen": "2026-12-09T09:16:28.797450+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30435,7 +30435,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-08T22:59:11.773755+00:00",
-      "last_seen": "2026-12-08T22:59:11.773755+00:00",
+      "last_seen": "2026-12-09T09:16:28.797579+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30462,7 +30462,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-08T22:59:11.773889+00:00",
-      "last_seen": "2026-12-08T22:59:11.773889+00:00",
+      "last_seen": "2026-12-09T09:16:28.797694+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30489,7 +30489,34 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-08T22:59:11.774011+00:00",
-      "last_seen": "2026-12-08T22:59:11.774011+00:00",
+      "last_seen": "2026-12-09T09:16:28.797814+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "1249087f65a084ab",
+      "title": "UK space delegation explores new partnerships at TASTI 2026",
+      "url": "https://www.gov.uk/government/news/uk-space-delegation-explores-new-partnerships-at-tasti-2026",
+      "start_date": "2026-12-09T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "The British Office Taipei and 8 UKspaceindustry organisations showcased technologies and explored partnership opportunities with Taiwan at TASTI 2026.",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-09T09:16:28.796325+00:00",
+      "last_seen": "2026-12-09T09:16:28.796325+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
