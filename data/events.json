@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-10T02:15:02.745717+00:00",
-  "total_sources": 1134,
+  "updated_at": "2026-12-10T21:53:16.148463+00:00",
+  "total_sources": 1142,
   "events": [
     {
       "id": "9ef3c839c0a5b948",
@@ -30218,7 +30218,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-08T09:35:45.491649+00:00",
-      "last_seen": "2026-12-10T02:15:02.471639+00:00",
+      "last_seen": "2026-12-10T21:53:15.956979+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30327,7 +30327,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-08T22:59:11.772594+00:00",
-      "last_seen": "2026-12-10T02:15:02.470398+00:00",
+      "last_seen": "2026-12-10T21:53:15.956102+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30354,7 +30354,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-08T22:59:11.773264+00:00",
-      "last_seen": "2026-12-10T02:15:02.470577+00:00",
+      "last_seen": "2026-12-10T21:53:15.956225+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30381,7 +30381,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-08T22:59:11.773434+00:00",
-      "last_seen": "2026-12-10T02:15:02.470712+00:00",
+      "last_seen": "2026-12-10T21:53:15.956319+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30408,7 +30408,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-08T22:59:11.773626+00:00",
-      "last_seen": "2026-12-10T02:15:02.470963+00:00",
+      "last_seen": "2026-12-10T21:53:15.956505+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30435,7 +30435,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-08T22:59:11.773755+00:00",
-      "last_seen": "2026-12-10T02:15:02.471129+00:00",
+      "last_seen": "2026-12-10T21:53:15.956625+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30462,7 +30462,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-08T22:59:11.773889+00:00",
-      "last_seen": "2026-12-10T02:15:02.471323+00:00",
+      "last_seen": "2026-12-10T21:53:15.956759+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30489,7 +30489,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-08T22:59:11.774011+00:00",
-      "last_seen": "2026-12-10T02:15:02.471496+00:00",
+      "last_seen": "2026-12-10T21:53:15.956879+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30516,7 +30516,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-09T09:16:28.796325+00:00",
-      "last_seen": "2026-12-10T02:15:02.470240+00:00",
+      "last_seen": "2026-12-10T21:53:15.955994+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30570,7 +30570,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-10T02:15:02.469695+00:00",
-      "last_seen": "2026-12-10T02:15:02.469695+00:00",
+      "last_seen": "2026-12-10T21:53:15.955684+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30597,7 +30597,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-10T02:15:02.469953+00:00",
-      "last_seen": "2026-12-10T02:15:02.469953+00:00",
+      "last_seen": "2026-12-10T21:53:15.955808+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30624,7 +30624,223 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-10T02:15:02.470107+00:00",
-      "last_seen": "2026-12-10T02:15:02.470107+00:00",
+      "last_seen": "2026-12-10T21:53:15.955916+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "e7c3e923ff3309e4",
+      "title": "Human Rights Day: Joint statement to the OSCE, December 2026",
+      "url": "https://www.gov.uk/government/speeches/human-rights-day-joint-statement-to-the-osce-december-2026",
+      "start_date": "2026-12-10T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "The UK and others recall that human rights and fundamental freedoms are essential for lasting peace and security in the OSCE region.",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-10T21:53:15.954240+00:00",
+      "last_seen": "2026-12-10T21:53:15.954240+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "390b715c0c0d29a9",
+      "title": "Combatting religious intolerance and defending freedom of religion or belief: UK statement to the OSCE, December 2026",
+      "url": "https://www.gov.uk/government/speeches/combatting-religious-intolerance-and-defending-freedom-of-religion-or-belief-uk-statement-to-the-osce-december-2026",
+      "start_date": "2026-12-10T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "Ambassador Neil Holland reaffirms the UK's commitment to freedom of religion or belief for all. OSCE participating States must translate shared commitments into concrete action against religious intolerance.",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-10T21:53:15.954917+00:00",
+      "last_seen": "2026-12-10T21:53:15.954917+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "b0fd80a4b80b447c",
+      "title": "Latest weekly winter virus surveillance data",
+      "url": "https://www.gov.uk/government/news/latest-ukhsa-weekly-winter-virus-surveillance-data",
+      "start_date": "2026-12-10T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "Report monitoring respiratory viruses for the 2026 to 2027 season.",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-10T21:53:15.955082+00:00",
+      "last_seen": "2026-12-10T21:53:15.955082+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "7a6998fc9a8f59df",
+      "title": "IBCA Community Update, 10 December",
+      "url": "https://www.gov.uk/government/publications/ibca-community-update-10-december",
+      "start_date": "2026-12-10T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "Infected Blood Compensation Authority's update that was circulated on",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-10T21:53:15.955167+00:00",
+      "last_seen": "2026-12-10T21:53:15.955167+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "48f3d73193367f37",
+      "title": "The UK Accelerator welcomes nine innovators to the NATO DIANA 2027 Accelerator Programme",
+      "url": "https://www.gov.uk/government/news/the-uk-accelerator-welcomes-nine-innovators-to-the-nato-diana-2027-accelerator-programme",
+      "start_date": "2026-12-10T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "The UK accelerator for NATO DIANA will work with innovators from the United States, Canada, Germany and the UK from January 2027",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-10T21:53:15.955245+00:00",
+      "last_seen": "2026-12-10T21:53:15.955245+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "910742c24ef3e337",
+      "title": "Chancellor India deal to bring UK thousands of jobs and millions in investment",
+      "url": "https://www.gov.uk/government/news/chancellor-india-deal-to-bring-uk-thousands-of-jobs-and-millions-in-investment--2",
+      "start_date": "2026-12-10T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "Thousands of jobs will be created and millions invested into the UK economy thanks to a to a landmark deal with India, the Chancellor has announced.",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-10T21:53:15.955360+00:00",
+      "last_seen": "2026-12-10T21:53:15.955360+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "66df36eb58676422",
+      "title": "\u00a370 million to boost safety and care for women and babies",
+      "url": "https://www.gov.uk/government/news/70-million-to-boost-safety-and-care-for-women-and-babies",
+      "start_date": "2026-12-10T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "Government sets out first stage of maternity and neonatal care overhaul to improve safety and tackle inequalities.",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-10T21:53:15.955479+00:00",
+      "last_seen": "2026-12-10T21:53:15.955479+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "e5ecc35a793ff641",
+      "title": "Building lasting health security",
+      "url": "https://www.gov.uk/government/speeches/minister-frith-speech-at-antimicrobial-resistance-conference",
+      "start_date": "2026-12-09T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "Health Innovation Minister James Frith led the UK delegation at a global ministerial conference on antimicrobial resistance (AMR) in Abuja, Nigeria.",
+      "organiser": null,
+      "tags": [
+        "conference"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-10T21:53:15.955584+00:00",
+      "last_seen": "2026-12-10T21:53:15.955584+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
