@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-11T13:23:20.021573+00:00",
-  "total_sources": 1149,
+  "updated_at": "2026-12-12T09:06:07.848017+00:00",
+  "total_sources": 1154,
   "events": [
     {
       "id": "9ef3c839c0a5b948",
@@ -30651,7 +30651,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-10T21:53:15.954240+00:00",
-      "last_seen": "2026-12-11T13:23:19.854728+00:00",
+      "last_seen": "2026-12-12T09:06:07.692594+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30678,7 +30678,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-10T21:53:15.954917+00:00",
-      "last_seen": "2026-12-11T13:23:19.854833+00:00",
+      "last_seen": "2026-12-12T09:06:07.692682+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30705,7 +30705,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-10T21:53:15.955082+00:00",
-      "last_seen": "2026-12-11T13:23:19.854978+00:00",
+      "last_seen": "2026-12-12T09:06:07.692803+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30732,7 +30732,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-10T21:53:15.955167+00:00",
-      "last_seen": "2026-12-11T13:23:19.855053+00:00",
+      "last_seen": "2026-12-12T09:06:07.692863+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30759,7 +30759,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-10T21:53:15.955245+00:00",
-      "last_seen": "2026-12-11T13:23:19.855137+00:00",
+      "last_seen": "2026-12-12T09:06:07.692921+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30786,7 +30786,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-10T21:53:15.955360+00:00",
-      "last_seen": "2026-12-11T13:23:19.855250+00:00",
+      "last_seen": "2026-12-12T09:06:07.693014+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30813,7 +30813,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-10T21:53:15.955479+00:00",
-      "last_seen": "2026-12-11T13:23:19.855365+00:00",
+      "last_seen": "2026-12-12T09:06:07.693122+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30840,7 +30840,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-10T21:53:15.955584+00:00",
-      "last_seen": "2026-12-11T13:23:19.855466+00:00",
+      "last_seen": "2026-12-12T09:06:07.693208+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30867,7 +30867,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-11T13:23:19.853352+00:00",
-      "last_seen": "2026-12-11T13:23:19.853352+00:00",
+      "last_seen": "2026-12-12T09:06:07.691923+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30894,7 +30894,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-11T13:23:19.854027+00:00",
-      "last_seen": "2026-12-11T13:23:19.854027+00:00",
+      "last_seen": "2026-12-12T09:06:07.692030+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30921,7 +30921,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-11T13:23:19.854173+00:00",
-      "last_seen": "2026-12-11T13:23:19.854173+00:00",
+      "last_seen": "2026-12-12T09:06:07.692129+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30948,7 +30948,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-11T13:23:19.854301+00:00",
-      "last_seen": "2026-12-11T13:23:19.854301+00:00",
+      "last_seen": "2026-12-12T09:06:07.692239+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30975,7 +30975,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-11T13:23:19.854426+00:00",
-      "last_seen": "2026-12-11T13:23:19.854426+00:00",
+      "last_seen": "2026-12-12T09:06:07.692343+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -31002,7 +31002,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-11T13:23:19.854518+00:00",
-      "last_seen": "2026-12-11T13:23:19.854518+00:00",
+      "last_seen": "2026-12-12T09:06:07.692417+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -31029,7 +31029,142 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-11T13:23:19.854637+00:00",
-      "last_seen": "2026-12-11T13:23:19.854637+00:00",
+      "last_seen": "2026-12-12T09:06:07.692520+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "323f6bc2191ad9ea",
+      "title": "Intertrade UK holds Northern Ireland business event to unlock internal market growth",
+      "url": "https://www.gov.uk/government/news/intertrade-uk-holds-northern-ireland-business-event-to-unlock-internal-market-growth",
+      "start_date": "2026-12-11T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "Businesses from every link in the supply chain come together",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-12T09:06:07.691034+00:00",
+      "last_seen": "2026-12-12T09:06:07.691034+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "8789b5050cb34904",
+      "title": "We welcome the UN Office for Central Africa's efforts to support credible and inclusive elections: UK statement at the UN Security Council",
+      "url": "https://www.gov.uk/government/speeches/we-welcome-the-un-office-for-central-africas-efforts-to-support-credible-and-inclusive-elections-uk-statement-at-the-un-security-council",
+      "start_date": "2026-12-11T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "Statement by Ambassador Kate Foster, UK Deputy Permanent Representative to the UN, at the UN Security Council meeting on Central Africa.",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-12T09:06:07.691561+00:00",
+      "last_seen": "2026-12-12T09:06:07.691561+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "fe1a6cce96b4b481",
+      "title": "Platform for change: Great Western Railway moves into public ownership",
+      "url": "https://www.gov.uk/government/news/platform-for-change-great-western-railway-moves-into-public-ownership",
+      "start_date": "2026-12-11T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "From this Sunday (13 December), Great Western Railway's services will be in public ownership, putting another essential service back under public control.",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-12T09:06:07.691689+00:00",
+      "last_seen": "2026-12-12T09:06:07.691689+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "4eb53f3c0c82ef16",
+      "title": "UK joins nine other nations in Norway to discuss space security",
+      "url": "https://www.gov.uk/government/news/uk-joins-nine-other-nations-in-norway-to-discuss-space-security",
+      "start_date": "2026-12-11T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "CombinedSpaceOperations Initiative partners met in Oslo, Norway, to enhancespacesecurity.",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-12T09:06:07.691788+00:00",
+      "last_seen": "2026-12-12T09:06:07.691788+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "0aaf02d263aabd46",
+      "title": "Certification Officer: Announcements",
+      "url": "https://www.gov.uk/government/news/certification-officer-announcements--2",
+      "start_date": "2026-12-11T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "General announcements and latest decisions of the Certification Officer.",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-12T09:06:07.691863+00:00",
+      "last_seen": "2026-12-12T09:06:07.691863+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
