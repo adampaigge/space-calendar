@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-14T12:08:26.511165+00:00",
-  "total_sources": 1156,
+  "updated_at": "2026-12-15T13:39:16.768386+00:00",
+  "total_sources": 1163,
   "events": [
     {
       "id": "9ef3c839c0a5b948",
@@ -30867,7 +30867,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-11T13:23:19.853352+00:00",
-      "last_seen": "2026-12-14T12:08:26.295585+00:00",
+      "last_seen": "2026-12-15T13:39:16.577091+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30894,7 +30894,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-11T13:23:19.854027+00:00",
-      "last_seen": "2026-12-14T12:08:26.295715+00:00",
+      "last_seen": "2026-12-15T13:39:16.577265+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30921,7 +30921,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-11T13:23:19.854173+00:00",
-      "last_seen": "2026-12-14T12:08:26.295821+00:00",
+      "last_seen": "2026-12-15T13:39:16.577397+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30948,7 +30948,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-11T13:23:19.854301+00:00",
-      "last_seen": "2026-12-14T12:08:26.295938+00:00",
+      "last_seen": "2026-12-15T13:39:16.577539+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30975,7 +30975,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-11T13:23:19.854426+00:00",
-      "last_seen": "2026-12-14T12:08:26.296056+00:00",
+      "last_seen": "2026-12-15T13:39:16.577685+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -31002,7 +31002,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-11T13:23:19.854518+00:00",
-      "last_seen": "2026-12-14T12:08:26.296154+00:00",
+      "last_seen": "2026-12-15T13:39:16.577792+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -31056,7 +31056,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-12T09:06:07.691034+00:00",
-      "last_seen": "2026-12-14T12:08:26.295049+00:00",
+      "last_seen": "2026-12-15T13:39:16.576477+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -31083,7 +31083,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-12T09:06:07.691561+00:00",
-      "last_seen": "2026-12-14T12:08:26.295160+00:00",
+      "last_seen": "2026-12-15T13:39:16.576591+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -31110,7 +31110,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-12T09:06:07.691689+00:00",
-      "last_seen": "2026-12-14T12:08:26.295299+00:00",
+      "last_seen": "2026-12-15T13:39:16.576759+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -31137,7 +31137,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-12T09:06:07.691788+00:00",
-      "last_seen": "2026-12-14T12:08:26.295417+00:00",
+      "last_seen": "2026-12-15T13:39:16.576897+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -31164,7 +31164,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-12T09:06:07.691863+00:00",
-      "last_seen": "2026-12-14T12:08:26.295509+00:00",
+      "last_seen": "2026-12-15T13:39:16.577005+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -31191,7 +31191,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-13T03:48:42.616488+00:00",
-      "last_seen": "2026-12-14T12:08:26.294833+00:00",
+      "last_seen": "2026-12-15T13:39:16.576187+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -31218,7 +31218,196 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-14T12:08:26.294241+00:00",
-      "last_seen": "2026-12-14T12:08:26.294241+00:00",
+      "last_seen": "2026-12-15T13:39:16.576084+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "8915106f5b16d60e",
+      "title": "ACMD publishes new report on cannabis-based medicines",
+      "url": "https://www.gov.uk/government/news/acmd-publishes-new-report-on-cannabis-based-medicines",
+      "start_date": "2026-12-15T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "The ACMD has made recommendations to address concerns around the market for unlicensed cannabis-based products for medicinal use.",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-15T13:39:16.574443+00:00",
+      "last_seen": "2026-12-15T13:39:16.574443+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "5ae402a36e278d83",
+      "title": "Martyn's Law: now is the time to prepare",
+      "url": "https://www.gov.uk/government/news/martyns-law-now-is-the-time-to-prepare",
+      "start_date": "2026-12-15T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "\u2026Laura Gibb, the SIA's Executive Director for Martyn's Law, updates on how premises andeventsshould get ready for the new legislation.\u2026",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-15T13:39:16.575181+00:00",
+      "last_seen": "2026-12-15T13:39:16.575181+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "2832d8a749fbde7e",
+      "title": "SIA encourages premises and events to get ready for Martyn's Law",
+      "url": "https://www.gov.uk/government/news/sia-encourages-premises-and-events-to-get-ready-for-martyns-law",
+      "start_date": "2026-12-15T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "New step-by-step guide to preparing for Martyn's Law published alongside final guidance on regulatory approach.",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-15T13:39:16.575371+00:00",
+      "last_seen": "2026-12-15T13:39:16.575371+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "2fa3f13d69d5bb06",
+      "title": "CDS RUSI Lecture: Establishing reality and offering hope",
+      "url": "https://www.gov.uk/government/speeches/cds-rusi-lecture-establishing-reality-and-offering-hope",
+      "start_date": "2026-12-14T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "Full text from the annual lecture given by the Chief of the Defence Staff, Air Chief Marshal Sir Richard Knighton at the Royal United Services Institute in 2026.",
+      "organiser": null,
+      "tags": [
+        "lecture"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-15T13:39:16.575518+00:00",
+      "last_seen": "2026-12-15T13:39:16.575518+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "d8b6fc4569bee2a2",
+      "title": "Sporting Events Act becomes law, helping UK bid for and host Major Events",
+      "url": "https://www.gov.uk/government/news/sporting-events-act-becomes-law-helping-uk-bid-for-and-host-major-events",
+      "start_date": "2026-12-14T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "The SportingEventsAct has received Royal Assent and is now law, giving the UK new powers to help bid for and host major international sportingevents.",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-15T13:39:16.575653+00:00",
+      "last_seen": "2026-12-15T13:39:16.575653+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "78b07149d3672e65",
+      "title": "Memorial to be built to honour victims and survivors of terrorism",
+      "url": "https://www.gov.uk/government/news/memorial-to-be-built-to-honour-victims-and-survivors-of-terrorism",
+      "start_date": "2026-12-14T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "A new permanent national memorial will be built dedicated to victims and survivors, to recognise those whose lives have been changed forever by terrorism.",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-15T13:39:16.575804+00:00",
+      "last_seen": "2026-12-15T13:39:16.575804+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "682904e2487a4f34",
+      "title": "Thousands to receive confirmation of \u00a3150 Warm Home Discount",
+      "url": "https://www.gov.uk/government/news/thousands-to-receive-confirmation-of-150-warm-home-discount",
+      "start_date": "2026-12-14T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "Around six million households will receive the Warm Home Discount this winter as the final batch of letters land on doormats this week",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-15T13:39:16.575947+00:00",
+      "last_seen": "2026-12-15T13:39:16.575947+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
