@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T08:19:58.706605+00:00",
-  "total_sources": 1166,
+  "updated_at": "2026-12-16T20:43:23.824855+00:00",
+  "total_sources": 1175,
   "events": [
     {
       "id": "9ef3c839c0a5b948",
@@ -31218,7 +31218,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-14T12:08:26.294241+00:00",
-      "last_seen": "2026-12-16T08:19:58.538154+00:00",
+      "last_seen": "2026-12-16T20:43:23.682164+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -31245,7 +31245,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-15T13:39:16.574443+00:00",
-      "last_seen": "2026-12-16T08:19:58.537267+00:00",
+      "last_seen": "2026-12-16T20:43:23.681418+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -31272,7 +31272,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-15T13:39:16.575181+00:00",
-      "last_seen": "2026-12-16T08:19:58.537383+00:00",
+      "last_seen": "2026-12-16T20:43:23.681512+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -31299,7 +31299,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-15T13:39:16.575371+00:00",
-      "last_seen": "2026-12-16T08:19:58.537515+00:00",
+      "last_seen": "2026-12-16T20:43:23.681622+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -31326,7 +31326,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-15T13:39:16.575518+00:00",
-      "last_seen": "2026-12-16T08:19:58.537631+00:00",
+      "last_seen": "2026-12-16T20:43:23.681715+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -31353,7 +31353,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-15T13:39:16.575653+00:00",
-      "last_seen": "2026-12-16T08:19:58.537767+00:00",
+      "last_seen": "2026-12-16T20:43:23.681814+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -31380,7 +31380,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-15T13:39:16.575804+00:00",
-      "last_seen": "2026-12-16T08:19:58.537902+00:00",
+      "last_seen": "2026-12-16T20:43:23.681926+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -31407,7 +31407,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-15T13:39:16.575947+00:00",
-      "last_seen": "2026-12-16T08:19:58.538030+00:00",
+      "last_seen": "2026-12-16T20:43:23.682032+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -31434,7 +31434,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-16T08:19:58.536196+00:00",
-      "last_seen": "2026-12-16T08:19:58.536196+00:00",
+      "last_seen": "2026-12-16T20:43:23.681081+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -31461,7 +31461,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-16T08:19:58.536986+00:00",
-      "last_seen": "2026-12-16T08:19:58.536986+00:00",
+      "last_seen": "2026-12-16T20:43:23.681208+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -31488,7 +31488,251 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-16T08:19:58.537124+00:00",
-      "last_seen": "2026-12-16T08:19:58.537124+00:00",
+      "last_seen": "2026-12-16T20:43:23.681300+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "876f99a0f7835d35",
+      "title": "Enabling permanent and sustainable change in our site communities",
+      "url": "https://www.gov.uk/government/case-studies/enabling-permanent-and-sustainable-change-in-our-site-communities",
+      "start_date": "2026-12-16T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "The NDA group is supporting the regeneration of North Anglesey through a \u00a3351,000 investment in a major project to create jobs, attract businesses and deliver lasting economic benefits.",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-16T20:43:23.679501+00:00",
+      "last_seen": "2026-12-16T20:43:23.679501+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "82506392e7f32977",
+      "title": "Millions urged to take steps to receive \u00a3100 Household Energy Payment from government they are entitled to this winter",
+      "url": "https://www.gov.uk/government/news/millions-urged-to-take-steps-to-receive-100-household-energy-payment-from-government-they-are-entitled-to-this-winter",
+      "start_date": "2026-12-16T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "Households across the country will receive a letter from the Chancellor with guidance on how to receive their Household Energy Payment.",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-16T20:43:23.680169+00:00",
+      "last_seen": "2026-12-16T20:43:23.680169+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "c4318a38eed5d036",
+      "title": "DfE Update 16 December 2026",
+      "url": "https://www.gov.uk/government/publications/dfe-update-16-december-2026",
+      "start_date": "2026-12-16T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "Latest information and actions from the Department for Education about funding, assurance and resource management, for academies, local authorities and further education providers.",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-16T20:43:23.680315+00:00",
+      "last_seen": "2026-12-16T20:43:23.680315+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "c261f1d2b3ec49b9",
+      "title": "HS2 6-monthly report to Parliament: December 2026",
+      "url": "https://www.gov.uk/government/speeches/hs2-6-monthly-report-to-parliament-december-2026",
+      "start_date": "2026-12-16T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "High Speed Two (HS2) updates on the programme reset, delivery progress, counter fraud measures, the Euston Delivery Company and expenditure.",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-16T20:43:23.680424+00:00",
+      "last_seen": "2026-12-16T20:43:23.680424+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "8cc3ad645fd40b9d",
+      "title": "Inside Griffin Park: five years, 2.6m live rounds and 1,136 AFOs",
+      "url": "https://www.gov.uk/government/news/inside-griffin-park-five-years-26m-live-rounds-and-1136-afos",
+      "start_date": "2026-12-16T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "Five years on, Griffin Park has evolved into a vital training and operational hub, preparing CNC officers to protect the UK\u2019s critical national infrastructure.",
+      "organiser": null,
+      "tags": [
+        "workshop"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-16T20:43:23.680527+00:00",
+      "last_seen": "2026-12-16T20:43:23.680527+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "7deeb17d67f128e2",
+      "title": "First cut to licence fee in history brings price down for millions of households",
+      "url": "https://www.gov.uk/government/news/first-cut-to-licence-fee-in-history-brings-price-down-for-millions-of-households",
+      "start_date": "2026-12-16T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "Households will now pay just \u00a312.50 a month, saving existing licence-fee paying households at least \u00a330 a year while protecting the BBC for generations to come",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-16T20:43:23.680657+00:00",
+      "last_seen": "2026-12-16T20:43:23.680657+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "84a61ece27d77be1",
+      "title": "Virtual simulation training for UK Armed Forces extended to 2030",
+      "url": "https://www.gov.uk/government/news/virtual-simulation-training-for-uk-armed-forces-extended-to-2030",
+      "start_date": "2026-12-16T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "UK Armed Forces can train in realistic virtual environments thanks to National Armaments\u2019 extended OneArc contract for Defence Virtual Simulation 2 (DVS2).",
+      "organiser": null,
+      "tags": [
+        "workshop",
+        "webinar"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-16T20:43:23.680779+00:00",
+      "last_seen": "2026-12-16T20:43:23.680779+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "2766c57fafefe7a2",
+      "title": "Agent Update: issue 150",
+      "url": "https://www.gov.uk/government/publications/agent-update-issue-150",
+      "start_date": "2026-12-16T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "Use the Agent Update to get updates and information from HMRC if you're a tax agent or adviser.",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-16T20:43:23.680892+00:00",
+      "last_seen": "2026-12-16T20:43:23.680892+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "619d6f9f1a7d964a",
+      "title": "Oxfordshire prison expanded by nearly 250 places to keep public safe",
+      "url": "https://www.gov.uk/government/news/oxfordshire-prison-expanded-by-nearly-250-places-to-keep-public-safe",
+      "start_date": "2026-12-16T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "A new 247-place houseblock has been added to HMP Bullingdon, as the Government presses ahead with the biggest prison expansion programme since the Victorian era.",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-16T20:43:23.680969+00:00",
+      "last_seen": "2026-12-16T20:43:23.680969+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
