@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15T13:39:16.768386+00:00",
-  "total_sources": 1163,
+  "updated_at": "2026-12-16T08:19:58.706605+00:00",
+  "total_sources": 1166,
   "events": [
     {
       "id": "9ef3c839c0a5b948",
@@ -30867,7 +30867,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-11T13:23:19.853352+00:00",
-      "last_seen": "2026-12-15T13:39:16.577091+00:00",
+      "last_seen": "2026-12-16T08:19:58.539014+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30894,7 +30894,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-11T13:23:19.854027+00:00",
-      "last_seen": "2026-12-15T13:39:16.577265+00:00",
+      "last_seen": "2026-12-16T08:19:58.539160+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -30921,7 +30921,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-11T13:23:19.854173+00:00",
-      "last_seen": "2026-12-15T13:39:16.577397+00:00",
+      "last_seen": "2026-12-16T08:19:58.539277+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -31056,7 +31056,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-12T09:06:07.691034+00:00",
-      "last_seen": "2026-12-15T13:39:16.576477+00:00",
+      "last_seen": "2026-12-16T08:19:58.538424+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -31083,7 +31083,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-12T09:06:07.691561+00:00",
-      "last_seen": "2026-12-15T13:39:16.576591+00:00",
+      "last_seen": "2026-12-16T08:19:58.538525+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -31110,7 +31110,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-12T09:06:07.691689+00:00",
-      "last_seen": "2026-12-15T13:39:16.576759+00:00",
+      "last_seen": "2026-12-16T08:19:58.538675+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -31137,7 +31137,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-12T09:06:07.691788+00:00",
-      "last_seen": "2026-12-15T13:39:16.576897+00:00",
+      "last_seen": "2026-12-16T08:19:58.538826+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -31164,7 +31164,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-12T09:06:07.691863+00:00",
-      "last_seen": "2026-12-15T13:39:16.577005+00:00",
+      "last_seen": "2026-12-16T08:19:58.538932+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -31191,7 +31191,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-13T03:48:42.616488+00:00",
-      "last_seen": "2026-12-15T13:39:16.576187+00:00",
+      "last_seen": "2026-12-16T08:19:58.538250+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -31218,7 +31218,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-14T12:08:26.294241+00:00",
-      "last_seen": "2026-12-15T13:39:16.576084+00:00",
+      "last_seen": "2026-12-16T08:19:58.538154+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -31245,7 +31245,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-15T13:39:16.574443+00:00",
-      "last_seen": "2026-12-15T13:39:16.574443+00:00",
+      "last_seen": "2026-12-16T08:19:58.537267+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -31272,7 +31272,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-15T13:39:16.575181+00:00",
-      "last_seen": "2026-12-15T13:39:16.575181+00:00",
+      "last_seen": "2026-12-16T08:19:58.537383+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -31299,7 +31299,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-15T13:39:16.575371+00:00",
-      "last_seen": "2026-12-15T13:39:16.575371+00:00",
+      "last_seen": "2026-12-16T08:19:58.537515+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -31326,7 +31326,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-15T13:39:16.575518+00:00",
-      "last_seen": "2026-12-15T13:39:16.575518+00:00",
+      "last_seen": "2026-12-16T08:19:58.537631+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -31353,7 +31353,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-15T13:39:16.575653+00:00",
-      "last_seen": "2026-12-15T13:39:16.575653+00:00",
+      "last_seen": "2026-12-16T08:19:58.537767+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -31380,7 +31380,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-15T13:39:16.575804+00:00",
-      "last_seen": "2026-12-15T13:39:16.575804+00:00",
+      "last_seen": "2026-12-16T08:19:58.537902+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -31407,7 +31407,88 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-15T13:39:16.575947+00:00",
-      "last_seen": "2026-12-15T13:39:16.575947+00:00",
+      "last_seen": "2026-12-16T08:19:58.538030+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "3f5517ee0a6ae774",
+      "title": "New \u201cSuper\u201d Nature Reserve opens in \u2018Bunyan\u2019s Backyard\u2019",
+      "url": "https://www.gov.uk/government/news/new-super-nature-reserve-opens-in-bunyans-backyard",
+      "start_date": "2026-12-16T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "The new \"super\" reserve puts wildlife-rich landscapes on the doorstep of over 750,000 people around Luton",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-16T08:19:58.536196+00:00",
+      "last_seen": "2026-12-16T08:19:58.536196+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "19976570b8754dc6",
+      "title": "UK statements at the December 2026 World Trade Organization General Council",
+      "url": "https://www.gov.uk/government/speeches/uk-statements-at-the-december-2026-world-trade-organization-general-council",
+      "start_date": "2026-12-15T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "Delivered by the UK's Permanent Representative to the WTO and UN, Kumar Iyer.",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-16T08:19:58.536986+00:00",
+      "last_seen": "2026-12-16T08:19:58.536986+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "2a53a456847ea6ba",
+      "title": "Response fulfilling commitment to bring together the available evidence on work coach and third-party employment support",
+      "url": "https://www.gov.uk/government/publications/response-fulfilling-commitment-to-bring-together-the-available-evidence-on-work-coach-and-third-party-employment-support",
+      "start_date": "2026-12-15T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "Letter from Minister for Employment Andrew Western MP to Debbie Abrahams MP, Chair of the Work and Pensions Committee.",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-16T08:19:58.537124+00:00",
+      "last_seen": "2026-12-16T08:19:58.537124+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
