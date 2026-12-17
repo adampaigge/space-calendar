@@ -1,5 +1,14 @@
 [
   {
+    "timestamp": "2026-12-17T04:26:58.959710+00:00",
+    "sources": 10,
+    "events_found": 20,
+    "events_added": 0,
+    "events_updated": 20,
+    "errors": [],
+    "duration_ms": 19051
+  },
+  {
     "timestamp": "2026-12-16T20:43:23.857194+00:00",
     "sources": 10,
     "events_found": 20,
@@ -889,14 +898,5 @@
     "events_updated": 16,
     "errors": [],
     "duration_ms": 49361
-  },
-  {
-    "timestamp": "2026-11-02T04:02:31.190752+00:00",
-    "sources": 10,
-    "events_found": 20,
-    "events_added": 1,
-    "events_updated": 19,
-    "errors": [],
-    "duration_ms": 38286
   }
 ]
