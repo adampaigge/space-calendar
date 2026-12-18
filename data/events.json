@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T11:54:55.538516+00:00",
-  "total_sources": 1186,
+  "updated_at": "2026-12-18T17:18:14.330854+00:00",
+  "total_sources": 1189,
   "events": [
     {
       "id": "9ef3c839c0a5b948",
@@ -31515,7 +31515,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-16T20:43:23.679501+00:00",
-      "last_seen": "2026-12-18T11:54:55.320829+00:00",
+      "last_seen": "2026-12-18T17:18:14.092281+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -31542,7 +31542,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-16T20:43:23.680169+00:00",
-      "last_seen": "2026-12-18T11:54:55.320988+00:00",
+      "last_seen": "2026-12-18T17:18:14.092474+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -31569,7 +31569,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-16T20:43:23.680315+00:00",
-      "last_seen": "2026-12-18T11:54:55.321183+00:00",
+      "last_seen": "2026-12-18T17:18:14.092662+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -31596,7 +31596,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-16T20:43:23.680424+00:00",
-      "last_seen": "2026-12-18T11:54:55.321335+00:00",
+      "last_seen": "2026-12-18T17:18:14.092807+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -31623,7 +31623,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-16T20:43:23.680527+00:00",
-      "last_seen": "2026-12-18T11:54:55.321470+00:00",
+      "last_seen": "2026-12-18T17:18:14.092948+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -31650,7 +31650,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-16T20:43:23.680657+00:00",
-      "last_seen": "2026-12-18T11:54:55.321630+00:00",
+      "last_seen": "2026-12-18T17:18:14.093118+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -31759,7 +31759,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-17T12:16:04.521270+00:00",
-      "last_seen": "2026-12-18T11:54:55.320465+00:00",
+      "last_seen": "2026-12-18T17:18:14.091906+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -31786,7 +31786,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-17T12:16:04.522280+00:00",
-      "last_seen": "2026-12-18T11:54:55.320629+00:00",
+      "last_seen": "2026-12-18T17:18:14.092075+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -31813,7 +31813,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-17T21:44:08.623177+00:00",
-      "last_seen": "2026-12-18T11:54:55.319586+00:00",
+      "last_seen": "2026-12-18T17:18:14.090984+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -31840,7 +31840,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-17T21:44:08.623687+00:00",
-      "last_seen": "2026-12-18T11:54:55.319750+00:00",
+      "last_seen": "2026-12-18T17:18:14.091148+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -31867,7 +31867,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-17T21:44:08.623801+00:00",
-      "last_seen": "2026-12-18T11:54:55.319895+00:00",
+      "last_seen": "2026-12-18T17:18:14.091295+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -31894,7 +31894,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-17T21:44:08.623877+00:00",
-      "last_seen": "2026-12-18T11:54:55.320025+00:00",
+      "last_seen": "2026-12-18T17:18:14.091427+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -31921,7 +31921,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-17T21:44:08.623935+00:00",
-      "last_seen": "2026-12-18T11:54:55.320126+00:00",
+      "last_seen": "2026-12-18T17:18:14.091569+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -31948,7 +31948,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-17T21:44:08.623995+00:00",
-      "last_seen": "2026-12-18T11:54:55.320248+00:00",
+      "last_seen": "2026-12-18T17:18:14.091684+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -31975,7 +31975,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-18T03:44:12.767176+00:00",
-      "last_seen": "2026-12-18T11:54:55.319438+00:00",
+      "last_seen": "2026-12-18T17:18:14.090838+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -32002,7 +32002,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-18T11:54:55.318406+00:00",
-      "last_seen": "2026-12-18T11:54:55.318406+00:00",
+      "last_seen": "2026-12-18T17:18:14.090532+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -32029,7 +32029,88 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-18T11:54:55.319274+00:00",
-      "last_seen": "2026-12-18T11:54:55.319274+00:00",
+      "last_seen": "2026-12-18T17:18:14.090688+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "aab3c87bc0f5325a",
+      "title": "Mexico joins the International Coalition to End Violence Against Women and Girls",
+      "url": "https://www.gov.uk/government/news/mexico-joins-the-international-coalition-to-end-violence-against-women-and-girls",
+      "start_date": "2026-12-18T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "Mexico becomes the tenth country to join the Coalition, a UK Government-led initiative to accelerate global action against gender-based violence.",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-18T17:18:14.089130+00:00",
+      "last_seen": "2026-12-18T17:18:14.089130+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "6d4f26177ca78a32",
+      "title": "Energy reforms to restore public control to bring down bills",
+      "url": "https://www.gov.uk/government/news/energy-reforms-to-restore-public-control-to-bring-down-bills",
+      "start_date": "2026-12-18T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "Reforms to Britain\u2019s broken energy system, following the publication of the Prime Minister\u2019s 10-Year Plan for Britain.",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-18T17:18:14.090145+00:00",
+      "last_seen": "2026-12-18T17:18:14.090145+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "43eef87e3146bf9f",
+      "title": "Two batches of asthma medicine, Uniphyllin 200 mg recalled as a precaution",
+      "url": "https://www.gov.uk/government/news/two-batches-of-asthma-medicine-uniphyllin-200-mg-recalled-as-a-precaution",
+      "start_date": "2026-12-18T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "Two batches of Uniphyllin 200 mg prolonged-release tablets, numbers 10029464 and 10029465, have been recalled as a precaution following stability testing that identified faster than expected drug release.",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-18T17:18:14.090325+00:00",
+      "last_seen": "2026-12-18T17:18:14.090325+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
