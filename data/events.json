@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21T03:45:52.846442+00:00",
-  "total_sources": 1189,
+  "updated_at": "2026-12-21T14:03:44.458286+00:00",
+  "total_sources": 1193,
   "events": [
     {
       "id": "9ef3c839c0a5b948",
@@ -31515,7 +31515,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-16T20:43:23.679501+00:00",
-      "last_seen": "2026-12-21T03:45:52.693407+00:00",
+      "last_seen": "2026-12-21T14:03:44.304900+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -31542,7 +31542,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-16T20:43:23.680169+00:00",
-      "last_seen": "2026-12-21T03:45:52.693516+00:00",
+      "last_seen": "2026-12-21T14:03:44.305059+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -31759,7 +31759,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-17T12:16:04.521270+00:00",
-      "last_seen": "2026-12-21T03:45:52.693148+00:00",
+      "last_seen": "2026-12-21T14:03:44.304618+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -31786,7 +31786,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-17T12:16:04.522280+00:00",
-      "last_seen": "2026-12-21T03:45:52.693257+00:00",
+      "last_seen": "2026-12-21T14:03:44.304747+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -31813,7 +31813,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-17T21:44:08.623177+00:00",
-      "last_seen": "2026-12-21T03:45:52.692542+00:00",
+      "last_seen": "2026-12-21T14:03:44.303965+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -31840,7 +31840,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-17T21:44:08.623687+00:00",
-      "last_seen": "2026-12-21T03:45:52.692679+00:00",
+      "last_seen": "2026-12-21T14:03:44.304089+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -31867,7 +31867,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-17T21:44:08.623801+00:00",
-      "last_seen": "2026-12-21T03:45:52.692775+00:00",
+      "last_seen": "2026-12-21T14:03:44.304196+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -31894,7 +31894,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-17T21:44:08.623877+00:00",
-      "last_seen": "2026-12-21T03:45:52.692858+00:00",
+      "last_seen": "2026-12-21T14:03:44.304293+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -31921,7 +31921,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-17T21:44:08.623935+00:00",
-      "last_seen": "2026-12-21T03:45:52.692924+00:00",
+      "last_seen": "2026-12-21T14:03:44.304370+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -31948,7 +31948,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-17T21:44:08.623995+00:00",
-      "last_seen": "2026-12-21T03:45:52.692991+00:00",
+      "last_seen": "2026-12-21T14:03:44.304452+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -31975,7 +31975,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-18T03:44:12.767176+00:00",
-      "last_seen": "2026-12-21T03:45:52.692451+00:00",
+      "last_seen": "2026-12-21T14:03:44.303849+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -32002,7 +32002,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-18T11:54:55.318406+00:00",
-      "last_seen": "2026-12-21T03:45:52.692257+00:00",
+      "last_seen": "2026-12-21T14:03:44.303637+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -32029,7 +32029,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-18T11:54:55.319274+00:00",
-      "last_seen": "2026-12-21T03:45:52.692356+00:00",
+      "last_seen": "2026-12-21T14:03:44.303742+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -32056,7 +32056,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-18T17:18:14.089130+00:00",
-      "last_seen": "2026-12-21T03:45:52.691404+00:00",
+      "last_seen": "2026-12-21T14:03:44.303275+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -32083,7 +32083,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-18T17:18:14.090145+00:00",
-      "last_seen": "2026-12-21T03:45:52.692011+00:00",
+      "last_seen": "2026-12-21T14:03:44.303392+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -32110,7 +32110,115 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-18T17:18:14.090325+00:00",
-      "last_seen": "2026-12-21T03:45:52.692132+00:00",
+      "last_seen": "2026-12-21T14:03:44.303503+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "6ecadc2f7e8867f4",
+      "title": "Rough Sleeping Programme: Factsheet and Mythbuster",
+      "url": "https://www.gov.uk/government/news/rough-sleeping-programme-factsheet-and-mythbuster",
+      "start_date": "2026-12-21T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "This factsheet clarifies misleading claims about the Government's Rough Sleeping Programme, including what constitutes an offer of a route off the streets",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-21T14:03:44.302150+00:00",
+      "last_seen": "2026-12-21T14:03:44.302150+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "cc0bf41941aa5d15",
+      "title": "Homes England announces \u00a3300,000 funding package to support new East Devon community",
+      "url": "https://www.gov.uk/government/news/homes-england-announces-300000-funding-package-to-support-new-east-devon-community",
+      "start_date": "2026-12-21T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "The government\u2019s housing and regeneration agency has today announced plans for Marlcombe, a proposed new community in East Devon, with the potential for at least 10,000 homes.",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-21T14:03:44.302809+00:00",
+      "last_seen": "2026-12-21T14:03:44.302809+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "174e03598db98dc0",
+      "title": "Bloomberg, LSEG and Tradeweb to support trading in UK digital instrument",
+      "url": "https://www.gov.uk/government/news/bloomberg-lseg-and-tradeweb-to-support-trading-in-uk-digital-instrument",
+      "start_date": "2026-12-21T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "The government has confirmed that Bloomberg and Tradeweb will support trading and pricing of DIGIT, as the UK moves towards issuing the G7\u2019s first digitally native sovereign bond.",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-21T14:03:44.302994+00:00",
+      "last_seen": "2026-12-21T14:03:44.302994+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "2345e0bda7ea9136",
+      "title": "Recommendations for the Prudential Regulation Committee: 2026 response",
+      "url": "https://www.gov.uk/government/publications/recommendations-for-the-prudential-regulation-committee-2026-response",
+      "start_date": "2026-12-21T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "Letter from the Governor of the Bank of England to the Chancellor of the Exchequer responding to the Treasury\u2019s November 2024 recommendations to the Prudential Regulation Committee.",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-21T14:03:44.303139+00:00",
+      "last_seen": "2026-12-21T14:03:44.303139+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
