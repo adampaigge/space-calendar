@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24T04:41:22.129233+00:00",
-  "total_sources": 1204,
+  "updated_at": "2026-12-24T13:08:03.092540+00:00",
+  "total_sources": 1206,
   "events": [
     {
       "id": "9ef3c839c0a5b948",
@@ -32002,7 +32002,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-18T11:54:55.318406+00:00",
-      "last_seen": "2026-12-24T04:41:21.981285+00:00",
+      "last_seen": "2026-12-24T13:08:03.002186+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -32029,7 +32029,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-18T11:54:55.319274+00:00",
-      "last_seen": "2026-12-24T04:41:21.981414+00:00",
+      "last_seen": "2026-12-24T13:08:03.002275+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -32056,7 +32056,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-18T17:18:14.089130+00:00",
-      "last_seen": "2026-12-24T04:41:21.980819+00:00",
+      "last_seen": "2026-12-24T13:08:03.001907+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -32083,7 +32083,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-18T17:18:14.090145+00:00",
-      "last_seen": "2026-12-24T04:41:21.980984+00:00",
+      "last_seen": "2026-12-24T13:08:03.001990+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -32110,7 +32110,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-18T17:18:14.090325+00:00",
-      "last_seen": "2026-12-24T04:41:21.981120+00:00",
+      "last_seen": "2026-12-24T13:08:03.002080+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -32164,7 +32164,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-21T14:03:44.302809+00:00",
-      "last_seen": "2026-12-24T04:41:21.980309+00:00",
+      "last_seen": "2026-12-24T13:08:03.001559+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -32191,7 +32191,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-21T14:03:44.302994+00:00",
-      "last_seen": "2026-12-24T04:41:21.980487+00:00",
+      "last_seen": "2026-12-24T13:08:03.001681+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -32218,7 +32218,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-21T14:03:44.303139+00:00",
-      "last_seen": "2026-12-24T04:41:21.980655+00:00",
+      "last_seen": "2026-12-24T13:08:03.001796+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -32272,7 +32272,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-22T18:40:33.984601+00:00",
-      "last_seen": "2026-12-24T04:41:21.979502+00:00",
+      "last_seen": "2026-12-24T13:08:03.001144+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -32299,7 +32299,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-22T18:40:33.985185+00:00",
-      "last_seen": "2026-12-24T04:41:21.979592+00:00",
+      "last_seen": "2026-12-24T13:08:03.001198+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -32326,7 +32326,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-22T18:40:33.985331+00:00",
-      "last_seen": "2026-12-24T04:41:21.979724+00:00",
+      "last_seen": "2026-12-24T13:08:03.001289+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -32353,7 +32353,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-22T18:40:33.985453+00:00",
-      "last_seen": "2026-12-24T04:41:21.979865+00:00",
+      "last_seen": "2026-12-24T13:08:03.001384+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -32380,7 +32380,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-22T18:40:33.985564+00:00",
-      "last_seen": "2026-12-24T04:41:21.980017+00:00",
+      "last_seen": "2026-12-24T13:08:03.001467+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -32407,7 +32407,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-23T04:35:33.034185+00:00",
-      "last_seen": "2026-12-24T04:41:21.979378+00:00",
+      "last_seen": "2026-12-24T13:08:03.001059+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -32434,7 +32434,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-23T13:00:31.241711+00:00",
-      "last_seen": "2026-12-24T04:41:21.979273+00:00",
+      "last_seen": "2026-12-24T13:08:03.000996+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -32461,7 +32461,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-23T22:30:29.047339+00:00",
-      "last_seen": "2026-12-24T04:41:21.978936+00:00",
+      "last_seen": "2026-12-24T13:08:03.000831+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -32488,7 +32488,7 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-23T22:30:29.047819+00:00",
-      "last_seen": "2026-12-24T04:41:21.979103+00:00",
+      "last_seen": "2026-12-24T13:08:03.000900+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
@@ -32515,7 +32515,61 @@
       "online": false,
       "confidence": 0.8999999999999999,
       "first_seen": "2026-12-24T04:41:21.978155+00:00",
-      "last_seen": "2026-12-24T04:41:21.978155+00:00",
+      "last_seen": "2026-12-24T13:08:03.000741+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "6a2cef739d29a158",
+      "title": "2026 Government Chemist Conference report and recordings",
+      "url": "https://www.gov.uk/government/news/2026-government-chemist-conference-report-and-recordings",
+      "start_date": "2026-12-24T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "Government Chemist Conference - Safe food for tomorrow\u2019s world: evidence-based measurement solutions for responsible regulation\n(recordings available below)",
+      "organiser": null,
+      "tags": [
+        "conference"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-24T13:08:03.000114+00:00",
+      "last_seen": "2026-12-24T13:08:03.000114+00:00",
+      "all_source_ids": [
+        "ukspaceagency"
+      ],
+      "all_source_names": [
+        "UK Space Agency"
+      ]
+    },
+    {
+      "id": "755633d3545ad6ee",
+      "title": "Rough Sleeping Programme: Factsheet and Mythbuster",
+      "url": "https://www.gov.uk/government/news/rough-sleeping-programme-factsheet-and-mythbuster",
+      "start_date": "2026-12-24T00:00:00+00:00",
+      "end_date": null,
+      "location": null,
+      "description": "This factsheet clarifies misleading claims about the Government's Rough Sleeping Programme, including what constitutes an offer of a route off the streets",
+      "organiser": null,
+      "tags": [
+        "other"
+      ],
+      "country": "GB",
+      "source_id": "ukspaceagency",
+      "source_name": "UK Space Agency",
+      "source_url": "https://www.gov.uk/search/news-and-communications?keywords=space+event&content_store_document_type=press_release,news_story",
+      "online": false,
+      "confidence": 0.8999999999999999,
+      "first_seen": "2026-12-24T13:08:03.000613+00:00",
+      "last_seen": "2026-12-24T13:08:03.000613+00:00",
       "all_source_ids": [
         "ukspaceagency"
       ],
